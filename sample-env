@@ -1,0 +1,22 @@
+
+create a .env file in the root of the project and add the following environment variables:
+
+PORT=4000
+
+NODE_ENV='development'
+
+
+# MONGODB SETUP
+
+DATABASE_URL=add your mongodb url here
+
+# Auth Secret for NextAuth
+
+AUTH_SECRET=use npx nextauth secret to generate a secret key
+
+
+# Google Auth
+
+AUTH_GOOGLE_ID=add your google client id here
+
+AUTH_GOOGLE_SECRET=add your google client secret here
